@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">MasjidConnect</string>
+    <string name="app_tagline">Digital Ibadah Assistant</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Digitalisasi Masjid</string>
+    <string name="onboarding_desc_1">Kelola dan pantau aktivitas masjid dengan mudah melalui satu platform digital yang terintegrasi</string>
+    <string name="onboarding_title_2">Laporkan &amp; Pantau Fasilitas Masjid</string>
+    <string name="onboarding_desc_2">Sampaikan keluhan atau kerusakan fasilitas masjid dengan mudah dan pantau progres perbaikannya secara real-time</string>
+    <string name="onboarding_title_3">Ikuti Jadwal Kajian &amp; Kegiatan</string>
+    <string name="onboarding_desc_3">Dapatkan informasi terbaru tentang jadwal kajian, kegiatan masjid, dan pengumuman penting lainnya</string>
+    <string name="next">Selanjutnya</string>
+    <string name="start">Mulai</string>
+    <string name="skip">Lewati</string>
+
+    <!-- Auth -->
+    <string name="welcome">Selamat Datang</string>
+    <string name="login_subtitle">Masuk ke akun MasjidConnect Anda</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Lupa Password?</string>
+    <string name="login">Masuk</string>
+    <string name="login_as_admin">Masuk sebagai Admin</string>
+    <string name="no_account">Belum punya akun?</string>
+    <string name="register">Daftar</string>
+    <string name="create_account">Buat Akun Baru</string>
+    <string name="register_subtitle">Daftar untuk memulai menggunakan MasjidConnect</string>
+    <string name="full_name">Nama Lengkap</string>
+    <string name="phone_number">Nomor Telepon</string>
+    <string name="confirm_password">Konfirmasi Password</string>
+    <string name="agree_terms">Saya menyetujui Syarat &amp; Ketentuan serta Kebijakan Privasi</string>
+    <string name="already_have_account">Sudah punya akun?</string>
+    <string name="reset_password">Lupa Password?</string>
+    <string name="reset_subtitle">Masukkan email Anda dan kami akan mengirimkan link untuk reset password</string>
+    <string name="send_reset_link">Kirim Link Reset</string>
+    <string name="back_to_login">Kembali ke Login</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">Assalamu\'alaikum</string>
+    <string name="prayer_times_today">Jadwal Shalat Hari Ini</string>
+    <string name="main_menu">Menu Utama</string>
+    <string name="kajian_schedule">Jadwal\nKajian</string>
+    <string name="activities">Kegiatan</string>
+    <string name="announcements">Pengumuman</string>
+    <string name="latest_announcements">Pengumuman Terbaru</string>
+    <string name="see_all">Lihat Semua</string>
+    <string name="report_issue">Laporkan Masalah</string>
+
+    <!-- Prayer Times -->
+    <string name="fajr">Subuh</string>
+    <string name="dhuhr">Dzuhur</string>
+    <string name="asr">Ashar</string>
+    <string name="maghrib">Maghrib</string>
+    <string name="isha">Isya</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="reports">Laporan</string>
+    <string name="kajian">Kajian</string>
+    <string name="notification">Notifikasi</string>
+
+    <!-- Notification -->
+    <string name="no_notifications">Belum Ada Notifikasi</string>
+    <string name="no_notifications_desc">
+        Notifikasi terkait kajian, laporan, dan pengumuman akan muncul di sini
+    </string>
+
+    <!-- Common -->
+    <string name="search">Cari</string>
+    <string name="save">Simpan</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Edit</string>
+    <string name="back">Kembali</string>
+    <string name="close">Tutup</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="ok">OK</string>
+    <string name="loading">Memuat...</string>
+    <string name="profile" />
+</resources>
